@@ -1,0 +1,13 @@
+
+node_modules
+.env
+.env.*
+.git
+*.log
+*.mp3
+*.bak
+__pycache__
+.venv
+uploads
+sample-policy.pdf
+sample-crop.jpg
