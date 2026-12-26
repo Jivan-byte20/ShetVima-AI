@@ -1,0 +1,14 @@
+﻿node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+*.bak
+*.mp3
+__pycache__/
+.venv/
+uploads/
+sample-policy.pdf
+sample-crop.jpg
+.github/modernize/

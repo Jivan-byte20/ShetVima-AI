@@ -1,0 +1,108 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap");
+
+@import "tailwindcss";
+
+:root {
+    font-family: "Noto Sans Devanagari", "Inter", sans-serif;
+    color: #0B3D20;
+    background: #F5F8F4;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+}
+
+button {
+    cursor: pointer;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+
+#services {
+    max-width: 1440px;
+    margin-inline: auto;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+#services > .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+#services > .grid > a {
+    min-height: 280px;
+    padding: 32px;
+    border-radius: 20px;
+}
+
+#services > .grid > a > div:first-child {
+    width: 72px;
+    height: 72px;
+    border-radius: 16px;
+}
+
+#services > .grid > a > div:first-child svg {
+    width: 34px;
+    height: 34px;
+}
+
+#services > .grid > a > h3 {
+    font-size: 26px;
+    margin-top: 22px;
+}
+
+#services > .grid > a > p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+#services > .grid > a > div:last-child {
+    font-size: 17px;
+}
+
+@media (max-width: 640px) {
+    #services > .grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    #services > .grid > a {
+        min-height: 240px;
+        padding: 24px;
+    }
+
+    #services > .grid > a > h3 {
+        font-size: 22px;
+    }
+
+    #services > .grid > a > p {
+        font-size: 16px;
+    }
+}
+
+
+html[lang="mr"] body {
+    font-family: "Noto Sans Devanagari", "Inter", sans-serif;
+}
+
+html[lang="en"] body {
+    font-family: "Inter", sans-serif;
+}
+
+button, input, select, textarea {
+    font-family: inherit;
+}
